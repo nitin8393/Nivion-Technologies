@@ -9,7 +9,7 @@ import ServicesPage from './components/ServicesPage';
 import Portfolio from './components/Portfolio';
 import Contact from './components/Contact';
 import ServiceDetails from './components/ServiceDetails';
-import WhatsAppButton from './components/WhatsAppButton';
+// import WhatsAppButton from './components/WhatsAppButton';
 import AIChatbot from './components/AIChatbot';
 
 const Footer = () => {
@@ -32,7 +32,7 @@ const Footer = () => {
 const App = () => {
   useEffect(() => {
     const cleanup = initScrollEffect();
-    return cleanup; 
+    return cleanup;
   }, []);
 
   return (
@@ -41,7 +41,7 @@ const App = () => {
 
         {/* NAVBAR */}
         <Nav />
-        
+
         {/* PAGE BODY ROUTES */}
         <main style={{ flex: '1 0 auto', paddingTop: '75px', position: 'relative', zIndex: 2 }}>
           <Routes>
@@ -53,15 +53,15 @@ const App = () => {
             <Route path="/services/:serviceId" element={<ServiceDetails />} />
           </Routes>
         </main>
-        
+
         {/* SHARED PREMIUM FOOTER */}
         <Footer />
 
         {/* STATIC FLOATING WHATSAPP BUTTON */}
-        <WhatsAppButton />
+        {/* <WhatsAppButton /> */}
 
         {/* STATIC FLOATING AI CHATBOT */}
-        <AIChatbot />
+        {/* <AIChatbot /> */}
       </div>
     </Router>
   );
